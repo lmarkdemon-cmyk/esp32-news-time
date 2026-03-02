@@ -1,7 +1,7 @@
 idf_component_register(
     SRCS
 
-                "app_main.c"
+        "app_main.c"
         "app_state.c"
         "wifi_mgr.c"
         "http_collect.c"
@@ -9,11 +9,13 @@ idf_component_register(
         "fb_gfx.c"
         "font5x7.c"
         "oled_ui.c"
+        "oled_u8g2.c"
     INCLUDE_DIRS "."
 
     REQUIRES
         esp_http_client
         esp-tls
+        u8g2
 
     PRIV_REQUIRES
         fatfs
