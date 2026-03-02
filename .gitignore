@@ -1,0 +1,22 @@
+# ESP-IDF / build
+build/
+sdkconfig
+sdkconfig.old
+dependencies.lock
+
+# CMake / Ninja
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+.ninja_deps
+.ninja_log
+
+# VSCode / IDE
+.vscode/
+.idea/
+
+# OS junk
+.DS_Store
+Thumbs.db
