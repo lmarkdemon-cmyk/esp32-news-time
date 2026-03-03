@@ -16,6 +16,7 @@ idf_component_register(
         esp_http_client
         esp-tls
         u8g2
+        lcd_pcf8574
 
     PRIV_REQUIRES
         fatfs
